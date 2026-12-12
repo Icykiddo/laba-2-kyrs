@@ -1,0 +1,35 @@
+Laba 4
+Test 1: Matrix 200x200, block 8x8, Lead time 0.0014047seconds
+Test 2: Matrix 400x400, block 8x8, Lead time 0.0016441seconds
+Test 3: Matrix 800x800, block 8x8, Lead time 0.0069039seconds
+Test 4: Matrix 1200x1200, block 8x8, Lead time 0.0191273seconds
+Test 5: Matrix 1600x1600, block 8x8, Lead time 0.0421834seconds
+Test 6: Matrix 2000x2000, block 8x8, Lead time 0.0772357seconds
+
+Test 1: Matrix 200x200, block 16x16, Lead time 0.0008398seconds
+Test 2: Matrix 400x400, block 16x16, Lead time 0.0018241seconds
+Test 3: Matrix 800x800, block 16x16, Lead time 0.0067645seconds
+Test 4: Matrix 1200x1200, block 16x16, Lead time 0.0196313seconds
+Test 5: Matrix 1600x1600, block 16x16, Lead time 0.0419395seconds
+Test 6: Matrix 2000x2000, block 16x16, Lead time 0.0773913seconds
+
+Test 1: Matrix 200x200, block 32x32, Lead time 0.0009833seconds
+Test 2: Matrix 400x400, block 32x32, Lead time 0.0017355seconds
+Test 3: Matrix 800x800, block 32x32, Lead time 0.0069307seconds
+Test 4: Matrix 1200x1200, block 32x32, Lead time 0.0197499seconds
+Test 5: Matrix 1600x1600, block 32x32, Lead time 0.0409392seconds
+Test 6: Matrix 2000x2000, block 32x32, Lead time 0.0778978seconds
+
+Test 1: Matrix 200x200, block 32x8, Lead time 0.0008776seconds
+Test 2: Matrix 400x400, block 32x8, Lead time 0.0017007seconds
+Test 3: Matrix 800x800, block 32x8, Lead time 0.0069547seconds
+Test 4: Matrix 1200x1200, block 32x8, Lead time 0.0198212seconds
+Test 5: Matrix 1600x1600, block 32x8, Lead time 0.0416143seconds
+Test 6: Matrix 2000x2000, block 32x8, Lead time 0.0788022seconds
+
+Test 1: Matrix 200x200, block 8x32, Lead time 0.0008018seconds
+Test 2: Matrix 400x400, block 8x32, Lead time 0.0016689seconds
+Test 3: Matrix 800x800, block 8x32, Lead time 0.0073742seconds
+Test 4: Matrix 1200x1200, block 8x32, Lead time 0.0202904seconds
+Test 5: Matrix 1600x1600, block 8x32, Lead time 0.0415672seconds
+Test 6: Matrix 2000x2000, block 8x32, Lead time 0.0775365seconds

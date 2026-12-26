@@ -44,6 +44,41 @@ Test 5: Matrix 1600x1600, treads 8, Lead time 8.12524seconds
 
 2)             Модифицировать программу из л/р №1 для параллельной работы по технологии OpenMP.  Провести серию экспериментов с разным количеством потоков (1, 2, 4, 8 и т.д.), разными размерами матриц (примерно 200, 400, 800, 1200, 1600, 2000), с разным количеством вычислительных ядер при наличии технической возможности (1, 2, 4, 8 и т.д. ), иначе использовать фиксированное существующее количество вычислительных ядер, например 4.
 
+Laba 4
+Test 1: Matrix 200x200, block 8x8, Lead time 0.000354seconds
+Test 2: Matrix 400x400, block 8x8, Lead time 0.001454seconds
+Test 3: Matrix 800x800, block 8x8, Lead time 0.007121seconds
+Test 4: Matrix 1200x1200, block 8x8, Lead time 0.018049seconds
+Test 5: Matrix 1600x1600, block 8x8, Lead time 0.040458seconds
+Test 6: Matrix 2000x2000, block 8x8, Lead time 0.072514seconds
+
+Test 1: Matrix 200x200, block 16x16, Lead time 0.000356seconds
+Test 2: Matrix 400x400, block 16x16, Lead time 0.001200seconds
+Test 3: Matrix 800x800, block 16x16, Lead time 0.006597seconds
+Test 4: Matrix 1200x1200, block 16x16, Lead time 0.018146seconds
+Test 5: Matrix 1600x1600, block 16x16, Lead time 0.039756seconds
+Test 6: Matrix 2000x2000, block 16x16, Lead time 0.068176seconds
+
+Test 1: Matrix 200x200, block 32x32, Lead time 0.000523seconds
+Test 2: Matrix 400x400, block 32x32, Lead time 0.001295seconds
+Test 3: Matrix 800x800, block 32x32, Lead time 0.006967seconds
+Test 4: Matrix 1200x1200, block 32x32, Lead time 0.016819seconds
+Test 5: Matrix 1600x1600, block 32x32, Lead time 0.036383seconds
+Test 6: Matrix 2000x2000, block 32x32, Lead time 0.067850seconds
+
+Test 1: Matrix 200x200, block 32x8, Lead time 0.000411seconds
+Test 2: Matrix 400x400, block 32x8, Lead time 0.001247seconds
+Test 3: Matrix 800x800, block 32x8, Lead time 0.006403seconds
+Test 4: Matrix 1200x1200, block 32x8, Lead time 0.016734seconds
+Test 5: Matrix 1600x1600, block 32x8, Lead time 0.037026seconds
+Test 6: Matrix 2000x2000, block 32x8, Lead time 0.069760seconds
+
+Test 1: Matrix 200x200, block 8x32, Lead time 0.000354seconds
+Test 2: Matrix 400x400, block 8x32, Lead time 0.001284seconds
+Test 3: Matrix 800x800, block 8x32, Lead time 0.007461seconds
+Test 4: Matrix 1200x1200, block 8x32, Lead time 0.016785seconds
+Test 5: Matrix 1600x1600, block 8x32, Lead time 0.036328seconds
+Test 6: Matrix 2000x2000, block 8x32, Lead time 0.067879seconds
 
 Lab 5
                                 Test 1

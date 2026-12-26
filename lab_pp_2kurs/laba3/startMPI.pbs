@@ -1,0 +1,7 @@
+#!/bin/bash
+#SBATCH --job-name=matMulMPI
+#SBATCH --time=00:30:00
+#SBATCH --partition batch
+#SBATCH --ntasks=4
+
+mpirun ./lab3_mpi

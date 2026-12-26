@@ -1,0 +1,7 @@
+Laba 3 (MPI), procs = 4
+Test 1: Matrix 200x200, procs 4, Lead time 0.002179seconds
+Test 2: Matrix 400x400, procs 4, Lead time 0.015386seconds
+Test 3: Matrix 800x800, procs 4, Lead time 0.122285seconds
+Test 4: Matrix 1200x1200, procs 4, Lead time 0.533558seconds
+Test 5: Matrix 1600x1600, procs 4, Lead time 1.274224seconds
+Test 6: Matrix 2000x2000, procs 4, Lead time 2.532546seconds
